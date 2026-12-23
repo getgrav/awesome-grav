@@ -70,6 +70,7 @@
 
 - [Grav Shopping Cart](https://gravcart.com) (Aug 2017)
 - [GitSync Plugin Overview](https://getgrav.org/blog/git-sync-plugin) (Dec 2016)
+- [Plandalf](https://github.com/plandalf/grav-plugin-plandalf) - Shortcodes for a buy button, a checkout in the page and a deadline timer (Dec 2026)
 
 ## Themes and Skeletons
 
